@@ -3,7 +3,6 @@
 </p>
 
 <br>
-# Nabilla Risma Ramadhani
 
 ### Informatics Engineering Student
 
